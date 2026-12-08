@@ -269,6 +269,7 @@ jobs:
           if-no-files-found: ignore
 
       - name: Push coverage report to codecov.io
+        if: github.repository == 'CiscoDevNet/ansible-nd'
         uses: codecov/codecov-action@v7
         with:
           working-directory: ansible_collections/cisco/nd
